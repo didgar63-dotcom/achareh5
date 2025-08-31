@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#2fb2ff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#1096e6" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="transparent"/>
+  <g transform="translate(300,180)">
+    <circle r="60" fill="url(#g)">
+      <animate attributeName="r" values="60;70;60" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.6;0.9" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <g>
+      <rect x="-120" y="-12" width="240" height="24" rx="12" fill="#ffffff" opacity="0.06"/>
+      <circle cx="-80" r="8" fill="#fff">
+        <animateTransform attributeName="transform" type="translate" values="0,0;40,0;0,0" dur="3.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="0" r="8" fill="#fff" opacity="0.9"/>
+      <circle cx="80" r="8" fill="#fff" opacity="0.6">
+        <animateTransform attributeName="transform" type="translate" values="0,0;-30,0;0,0" dur="3s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+</svg>
